@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <Version>0.1.0</Version>
+        <Authors>SkyCD</Authors>
+        <Description>DryIoc dependency resolution for CommandDotNet.</Description>
+        <RepositoryUrl>https://github.com/SkyCD/SkyCD.Extensions.CommandDotNet.DryIoc</RepositoryUrl>
+        <PackageLicenseFile>LICENSE</PackageLicenseFile>
+        <PackageReadmeFile>README.md</PackageReadmeFile>
+        <PackageTags>commanddotnet;cli;dryioc;dependency-injection</PackageTags>
+    </PropertyGroup>
+    <ItemGroup>
+        <PackageReference Include="CommandDotNet" Version="[8.1.1,10.0.0)" />
+        <PackageReference Include="DryIoc.dll" Version="[5.4.3,7.0.0)" />
+        <None Include="../../LICENSE" Pack="true" PackagePath="" />
+        <None Include="../../README.md" Pack="true" PackagePath="" />
+    </ItemGroup>
+</Project>
